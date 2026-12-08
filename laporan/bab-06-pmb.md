@@ -1,10 +1,10 @@
-<p align="center"><img src="../assets/logo-pens.png" alt="Logo PENS" width="120"></p>
-
 # PRAKTIKUM UJI COBA PMB — DEVSECOPS BAB VI
 
-**Mata kuliah:** Workshop DevOps  
-**Praktikan:** Ibram Maulana Akhsanul Qasasi (3126640014)  
-**Institusi:** Politeknik Elektronika Negeri Surabaya — 2026
+**Disusun untuk Memenuhi Tugas Mata Kuliah:** Workshop DevOps
+**Oleh:** Ibram Maulana Akhsanul Qasasi
+**NRP:** 3126640014
+**Program Studi:** D4 Lanjut Jenjang Teknik Informatika
+**Institusi:** Politeknik Elektronika Negeri Surabaya
 
 ## A. Persiapan lingkungan
 

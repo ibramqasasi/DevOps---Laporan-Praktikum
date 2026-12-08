@@ -1,8 +1,6 @@
-<p align="center"><img src="../assets/logo-pens.png" alt="Logo PENS" width="120"></p>
-
 # BAB V: PROSTGRESQL, PGADMIN, VOLUME, BACKUP, DAN RESTORE
 
-**Mata kuliah:** Workshop DevOps  
+**Disusun untuk Memenuhi Tugas Mata kuliah:** Workshop DevOps  
 **Kelompok:** 2  
 **Anggota:** Ibram Maulana Akhsanul Qasasi (3126640014), Yusuf Rahmadhani Asy’ari (3126640042), Vernanda Mulia Hamonangan Manurung (3126640044)  
 **Dosen pengampu:** Dr. Ferry Astika Saputra, ST, M.Sc — Politeknik Elektronika Negeri Surabaya (2026)
